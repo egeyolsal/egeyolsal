@@ -70,15 +70,15 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=0D1117&title_color=2F80ED&text_color=C9D1D9&icon_color=2F80ED&ring_color=2F80ED&border_color=30363D&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&icon_color=2F80ED&ring_color=2F80ED&border_color=E4E2E2&border_radius=10" />
-    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&icon_color=2F80ED&ring_color=2F80ED&border_color=E4E2E2&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=0D1117&title_color=2F80ED&text_color=C9D1D9&icon_color=2F80ED&ring_color=2F80ED&border_color=30363D&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&icon_color=2F80ED&ring_color=2F80ED&border_color=E4E2E2&border_radius=10" />
+    <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=egeyolsal&show_icons=true&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&icon_color=2F80ED&ring_color=2F80ED&border_color=E4E2E2&border_radius=10" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=0D1117&title_color=2F80ED&text_color=C9D1D9&border_color=30363D&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&border_color=E4E2E2&border_radius=10" />
-    <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&border_color=E4E2E2&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=0D1117&title_color=2F80ED&text_color=C9D1D9&border_color=30363D&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&border_color=E4E2E2&border_radius=10" />
+    <img height="170" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=egeyolsal&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=2F80ED&text_color=434D58&border_color=E4E2E2&border_radius=10" />
   </picture>
 </p>
 
